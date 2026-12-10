@@ -6,8 +6,8 @@ Backend **FastAPI** + PostgreSQL, frontend **Next.js** + Tailwind CSS.
 ## Membres de l'équipe
 | Nom | Matricule | Responsabilité |
 |---|---|---|
-| Jenny _(nom de famille à compléter)_ | _à compléter_ | Backend, base de données, tests |
-| _Nom du 2e membre_ | _à compléter_ | Frontend |
+| Jenny Flore CHERFILS | CHEJ94522000 | Backend, base de données, tests |
+| Jean-Vanex NOEL | noej22051993 | Frontend |
 
 ## Identifiants de l'administrateur de test
 - Courriel : `admin@horizon.ht`
@@ -43,15 +43,14 @@ Documentation Swagger : <http://localhost:8000/docs>
 Données de démonstration (facultatif) : `python -m app.seed_demo`
 
 ## Lancer le frontend (port 3000)
-Le backend doit déjà tourner sur le port 8000.
+_À compléter par le membre du frontend._
 ```bash
 cd frontend
-cp .env.example .env.local     # Windows : copy .env.example .env.local
+cp .env.example .env.local     # NEXT_PUBLIC_API_URL=http://localhost:8000
 npm install
 npm run dev
 ```
 Ouvrir <http://localhost:3000> et se connecter avec l'administrateur de test.
-Pages : connexion, tableau de bord, classes, élèves (filtre, recherche, pagination), fiche et relevé d'un élève, matières, notes.
 
 ## Tests
 ```bash
@@ -65,7 +64,7 @@ Les tests utilisent une base SQLite en mémoire : PostgreSQL n'est pas nécessai
 cp .env.example .env           # remplir les CHANGE_ME
 docker compose up --build
 ```
-Lance PostgreSQL, l'API (<http://localhost:8000/docs>) et le frontend (<http://localhost:3000>).
+Lance PostgreSQL et l'API (<http://localhost:8000/docs>). Le service `frontend` s'active dans `docker-compose.yml` une fois `frontend/Dockerfile` créé.
 
 ## Structure du dépôt
 ```
